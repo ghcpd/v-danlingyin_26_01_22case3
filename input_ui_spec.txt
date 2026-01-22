@@ -1,0 +1,33 @@
+App Name: Learning Progress Tracker
+
+Pages:
+1. Dashboard
+2. Course Detail
+
+Entities:
+- Course:
+  - id
+  - title
+  - totalLessons
+- Lesson:
+  - id
+  - title
+  - completed (boolean)
+
+Features:
+- Dashboard:
+  - List all courses
+  - Show completion percentage per course
+
+- Course Detail:
+  - List lessons
+  - Toggle lesson completion
+  - Display updated progress
+
+Behavior:
+- Progress percentage recalculated dynamically
+- Dashboard reflects changes immediately
+
+Constraints:
+- No persistence
+- No authentication
