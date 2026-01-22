@@ -1,0 +1,71 @@
+Claude-Opus-4.5  ：：
+User: Prompt
+You are a frontend engineer.
+
+Your task is to create a complete learning progress tracking application
+from scratch using input_ui_spec.txt.
+
+This UI Case evaluates:
+- Derived state computation
+- Data modeling
+- Dashboard-style UI
+
+Requirements:
+- Any modern frontend stack allowed
+- Fully runnable application
+- Mock data only
+
+Rules:
+- Do NOT invent scoring logic
+- Do NOT omit progress calculations
+- Do NOT skip README
+
+GitHub Copilot: I'll create a complete Learning Progress Tracker application using React with Vite. Let me build this step by step. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/index.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/data/mockData.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/context/LearningContext.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/components/ProgressBar.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/components/CourseCard.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/components/LessonItem.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/components/Header.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/pages/Dashboard.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/pages/CourseDetail.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/public/vite.svg)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Opus-4.5/learning-progress-tracker/README.md)
+
+Now let me install the dependencies and run the application: 
+
+Ran terminal command: cd "c:\Users\v-danlingyin\Documents\microsoft_projects_files\bugBash\26.1\1.22\case3\Claude-Opus-4.5\learning-progress-tracker"; npm install
+
+Ran terminal command: npm run dev
+
+Let me navigate properly to the project folder and run the dev server: 
+
+Ran terminal command: Set-Location "c:\Users\v-danlingyin\Documents\microsoft_projects_files\bugBash\26.1\1.22\case3\Claude-Opus-4.5\learning-progress-tracker"; npm run dev
+
+The application is running. Let me open it in the browser: 
+
+Opened Simple Browser at http://localhost:5174
+
+Made changes.

@@ -1,0 +1,20 @@
+Prompt
+You are a frontend engineer.
+
+Your task is to create a complete learning progress tracking application
+from scratch using input_ui_spec.txt.
+
+This UI Case evaluates:
+- Derived state computation
+- Data modeling
+- Dashboard-style UI
+
+Requirements:
+- Any modern frontend stack allowed
+- Fully runnable application
+- Mock data only
+
+Rules:
+- Do NOT invent scoring logic
+- Do NOT omit progress calculations
+- Do NOT skip README
