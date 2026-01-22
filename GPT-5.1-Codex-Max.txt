@@ -1,0 +1,46 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend engineer.
+
+Your task is to create a complete learning progress tracking application
+from scratch using input_ui_spec.txt.
+
+This UI Case evaluates:
+- Derived state computation
+- Data modeling
+- Dashboard-style UI
+
+Requirements:
+- Any modern frontend stack allowed
+- Fully runnable application
+- Mock data only
+
+Rules:
+- Do NOT invent scoring logic
+- Do NOT omit progress calculations
+- Do NOT skip README
+
+GitHub Copilot: Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/src/styles.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/GPT-5.1-Codex-Max/README.md)
+
+Built a runnable React + Vite learning progress tracker with live derived percentages and mock data only.
+
+- App/UI logic in App.jsx; computes course progress from lesson completion, updates dashboard instantly, and supports per-lesson toggle.
+- Styling and layout in styles.css; intentional light gradient, cards, progress bars, and responsive single-column fallback.
+- Entry wiring in main.jsx and index.html; Vite config in vite.config.js.
+- Scripts/deps in package.json; usage documented in README.md.
+
+Next steps: `npm install` then `npm run dev` to launch, or `npm run build`/`npm run preview` for a production build.
+
+Made changes.
