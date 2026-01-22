@@ -1,0 +1,91 @@
+Claude-Sonnet-4.5  :
+User: Prompt
+You are a frontend engineer.
+
+Your task is to create a complete learning progress tracking application
+from scratch using input_ui_spec.txt.
+
+This UI Case evaluates:
+- Derived state computation
+- Data modeling
+- Dashboard-style UI
+
+Requirements:
+- Any modern frontend stack allowed
+- Fully runnable application
+- Mock data only
+
+Rules:
+- Do NOT invent scoring logic
+- Do NOT omit progress calculations
+- Do NOT skip README
+
+GitHub Copilot: Optimizing tool selection...I'll create a complete Learning Progress Tracker application using React + TypeScript with Vite. Let me build this from scratch. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/tsconfig.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/tsconfig.node.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/vite.config.ts)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/types.ts)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/data/mockData.ts)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/utils/progressUtils.ts)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/components/Dashboard.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/components/CourseDetail.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/App.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/src/main.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/.gitignore)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case3/Claude-Sonnet-4.5/README.md)
+
+Perfect! I've created a complete Learning Progress Tracker application. Here's what was built:
+
+## Application Structure
+
+**Core Files:**
+- package.json - Dependencies and scripts
+- vite.config.ts - Vite configuration
+- tsconfig.json - TypeScript setup
+- index.html - Entry HTML
+
+**Source Code:**
+- types.ts - Data models (Course, Lesson)
+- mockData.ts - 4 sample courses with lessons
+- progressUtils.ts - Progress calculation logic
+- Dashboard.tsx - Dashboard with course list
+- CourseDetail.tsx - Course detail with lesson toggling
+- App.tsx - Main app with routing and state management
+- main.tsx - React entry point
+
+## Key Features Implemented
+
+✅ **Dashboard**: Lists courses with completion percentages and progress bars
+✅ **Course Detail**: Shows lessons with toggle completion functionality
+✅ **Progress Calculation**: `(completed lessons / total lessons) × 100`
+✅ **Dynamic Updates**: Progress recalculates immediately when toggling lessons
+✅ **Derived State**: Progress computed from lesson completion status
+✅ **Mock Data**: 4 courses with varying completion states
+✅ **Complete README**: Installation and usage instructions
+
+## To Run:
+
+```bash
+npm install
+npm run dev
+```
+
+The app will open at `http://localhost:5173`
+
+Made changes.
